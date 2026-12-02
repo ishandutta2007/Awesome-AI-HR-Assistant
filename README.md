@@ -132,24 +132,19 @@ A curated list of the best open-source AI HR assistants, open-source HRIS & peop
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The global AI in HR market is valued at approximately **$5.3B–$6.3B in 2026** (with the Generative AI in HR sub-segment at ~$2.75B, growing at 23%–27% CAGR). The sector is **moderately fragmented**: while dozens of specialized startups compete in niche areas like conversational recruiting and RAG policy bots, the enterprise core is increasingly **consolidating** around major HCM/ITSM suites (e.g., Workday acquiring Paradox, ServiceNow acquiring Moveworks, and Automation Anywhere acquiring Aisera).
 
-* [Gusto Gus (AI Assistant)](https://gusto.com) - AI-powered HR and payroll assistant for small and mid-sized businesses helping founders and managers navigate compliance, benefits, and people operations.
-
-* [Rippling AI](https://rippling.com) - AI-powered workforce platform automating HR, IT, and payroll workflows, predictive reporting, and employee support across global teams.
-
-* [ADP Assist](https://adp.com) - Generative AI companion built into ADP HCM and payroll platforms providing actionable workforce insights, payroll anomaly detection, and HR guidance.
-
-* [Workday Assistant](https://workday.com) - Conversational digital assistant embedded across Workday HCM and Financials enabling employees to request time off, check pay slips, and query HR policies.
-
-* [Leena AI](https://leena.ai) - Autonomous conversational AI work assistant specializing in HR service delivery, employee onboarding, policy Q&A, and enterprise ticketing automation.
-
-* [Moveworks](https://moveworks.com) - Enterprise AI copilot that resolves employee HR, IT, finance, and facilities requests autonomously inside Slack and Microsoft Teams.
-
-* [Paradox (Olivia)](https://paradox.ai) - Conversational AI recruiting assistant automating candidate screening, high-volume interview scheduling, and onboarding via SMS, WhatsApp, and web chat.
-
-* [Aisera](https://aisera.com) - Enterprise generative AI service management platform offering domain-specific AI copilots for HR, IT, and employee self-service resolution.
-
-* [MeBeBot](https://mebebot.com) - AI-powered employee support chatbot for Slack and Microsoft Teams providing instant answers to HR, IT, and operations FAQs plus pulse surveys.
-
-* [Espressive (Barista)](https://espressive.com) - AI-based virtual support agent automating employee self-service across HR, IT, and payroll with natural-language understanding and personalized workflows.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| [ADP Assist](https://adp.com) | Generative AI companion built into ADP HCM and payroll platforms providing actionable workforce insights, payroll anomaly detection, and HR guidance. | Starts at $79/mo + per-employee fee (RUN Essential); $23–$30+ PEPM (Workforce Now) | 3-month promotional free trial on select SMB RUN packages; no self-serve trial for mid-market/enterprise (demo only) | ~$125B market cap (~$21.9B annual revenue) |
+| [Workday Assistant](https://workday.com) | Conversational digital assistant embedded across Workday HCM and Financials enabling employees to request time off, check pay slips, and query HR policies. | Starts at $100,000–$150,000+/yr minimum (~$35–$100+ PEPM) | 30-day free trial for Workday Adaptive Planning only; no free trial for core HCM suite (demo only) | ~$43B–$46B market cap (~$9.55B annual revenue) |
+| [Rippling AI](https://rippling.com) | AI-powered workforce platform automating HR, IT, and payroll workflows, predictive reporting, and employee support across global teams. | Starts at $8 PEPM + ~$40+/mo platform base fee | 14-day free trial on select standalone IT modules; 6 months free for eligible VC-backed startups; no full-suite free trial | $13B+ valuation (hundreds of millions ARR) |
+| [Gusto Gus (AI Assistant)](https://gusto.com) | AI-powered HR and payroll assistant for small and mid-sized businesses helping founders and managers navigate compliance, benefits, and people operations. | Starts at $49/mo base + $6/mo per person (Simple plan) | No standard full-platform free trial; occasional promotional trials on add-ons (e.g., Time & Attendance Plus) | ~$9.3B valuation ($1B+ TTM revenue) |
+| [Moveworks](https://moveworks.com) | Enterprise AI copilot that resolves employee HR, IT, finance, and facilities requests autonomously inside Slack and Microsoft Teams. | Starts at $50,000–$90,000/yr minimum (~$150/user/yr on AWS Marketplace) | No free plan or self-serve free trial; evaluation via custom sales demos and PoC discussions | $2.85B acquisition by ServiceNow ($100M+ ARR) |
+| [Paradox (Olivia)](https://paradox.ai) | Conversational AI recruiting assistant automating candidate screening, high-volume interview scheduling, and onboarding via SMS, WhatsApp, and web chat. | Starts at ~$1,000/mo (~$12,000/yr) for baseline features | No self-serve free trial; evaluation via custom sales demo or scoped enterprise pilot | $1.5B valuation (acquired by Workday; ~$115M–$123M est. ARR) |
+| [Aisera](https://aisera.com) | Enterprise generative AI service management platform offering domain-specific AI copilots for HR, IT, and employee self-service resolution. | Starts at $90,000–$200,000+/yr (up to ~1,000 users) | No free tier or self-serve trial; evaluation via custom demo or managed Proof of Concept (PoC) | ~$130M–$257M est. ARR ($165M–$175M raised; acquired by Automation Anywhere) |
+| [Leena AI](https://leena.ai) | Autonomous conversational AI work assistant specializing in HR service delivery, employee onboarding, policy Q&A, and enterprise ticketing automation. | Custom per-employee/yr license or annual platform fee + token usage (enterprise quote) | No public self-serve free trial; evaluation via discovery demo and controlled Proof-of-Value (PoV) sandbox | ~$120M–$250M est. valuation (~$15M–$60M+ est. ARR; $40M raised) |
+| [Espressive (Barista)](https://espressive.com) | AI-based virtual support agent automating employee self-service across HR, IT, and payroll with natural-language understanding and personalized workflows. | Custom enterprise quote based on workforce seats and modules (no public starter tier) | No free tier or free trial; evaluation via scheduled demo and custom PoC | ~$11.7M est. ARR ($53M raised; acquired by Resolve) |
+| [MeBeBot](https://mebebot.com) | AI-powered employee support chatbot for Slack and Microsoft Teams providing instant answers to HR, IT, and operations FAQs plus pulse surveys. | Starts at $1.50–$3.50 PEPM | 7-day free trial with sample/generic data in Slack, Teams, or Google Workspace; scoped paid pilots available | ~$1.2M est. ARR (private, venture-backed) |
